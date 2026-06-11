@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <PublishAot>true</PublishAot>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+
+    <!-- Surface all AOT/trim warnings -->
+    <SuppressTrimAnalysisWarnings>false</SuppressTrimAnalysisWarnings>
+    <EnableTrimAnalyzer>true</EnableTrimAnalyzer>
+    <EnableAotAnalyzer>true</EnableAotAnalyzer>
+    <IlcGenerateMstatFile>true</IlcGenerateMstatFile>
+ <IlcGenerateDgmlFile>true</IlcGenerateDgmlFile>
+
+
+  </PropertyGroup>
+
+  <!-- Runtime feature switches -->
+  <ItemGroup>
+    <RuntimeHostConfigurationOption Include="NuGet.UseSystemTextJsonDeserialization" Value="true" Trim="true" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\NuGet.Client\src\NuGet.Core\NuGet.Protocol\NuGet.Protocol.csproj" />
+  </ItemGroup>
+
+   <ItemGroup>
+   <ILLinkTrimAssembly Include="Newtonsoft.Json" Visible="false" />
+ </ItemGroup>
+
+
+</Project>
