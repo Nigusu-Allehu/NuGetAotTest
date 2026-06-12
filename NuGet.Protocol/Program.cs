@@ -5497,7 +5497,7 @@ public static class NuGetProtocolApiExerciser
         try
         {
             _ = typeof(global::NuGet.Protocol.ServiceIndexResourceV3);
-            _ = new global::NuGet.Protocol.ServiceIndexResourceV3(default(global::Newtonsoft.Json.Linq.JObject)!, default(global::System.DateTime));
+            // _ = new global::NuGet.Protocol.ServiceIndexResourceV3(default(global::Newtonsoft.Json.Linq.JObject)!, default(global::System.DateTime)); // RUC-annotated: uses Newtonsoft.Json reflection-based deserialization
             _ = default(global::NuGet.Protocol.ServiceIndexResourceV3)!.Entries;
             _ = default(global::NuGet.Protocol.ServiceIndexResourceV3)!.Json;
             _ = default(global::NuGet.Protocol.ServiceIndexResourceV3)!.RequestTime;

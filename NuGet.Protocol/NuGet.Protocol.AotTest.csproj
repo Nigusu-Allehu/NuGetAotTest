@@ -12,7 +12,8 @@
     <EnableTrimAnalyzer>true</EnableTrimAnalyzer>
     <EnableAotAnalyzer>true</EnableAotAnalyzer>
     <IlcGenerateMstatFile>true</IlcGenerateMstatFile>
- <IlcGenerateDgmlFile>true</IlcGenerateDgmlFile>
+    <IlcGenerateDgmlFile>true</IlcGenerateDgmlFile>
+    <IlcGenerateMapFile>true</IlcGenerateMapFile>
 
 
   </PropertyGroup>
